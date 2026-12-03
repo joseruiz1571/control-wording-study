@@ -2,7 +2,7 @@
 
 When an LLM assesses whether an AI system meets a NIST SP 800-53 control, does the *wording* of the control change the verdict? This archive measures that on one frozen evidence fixture, one model (`claude-sonnet-4-6`, temperature 0), and 40 official Rev 5 statements each with four meaning-preserving paraphrases.
 
-**In plain words.** Reword a control without changing what it asks, and one control in four got a different verdict. Rewriting the ten that moved with a fixed vocabulary left three still moving. A second assessor on the same strings moved too, on different controls: see [`second-assessor/`](second-assessor/README.md).
+**In plain words.** Reword a control without changing what it asks, and one control in four got a different verdict. Rewriting the ten that moved with a fixed vocabulary left three still moving. A second assessor on the same strings moved too, on different controls: see [`second-assessor/`](second-assessor/README.md). I predicted which controls would move, and I was wrong. The archive says so.
 
 **Status.** Frozen archive, tagged `v1.0.0`. The tables and logs here do not change. Later studies get their own directory or repository.
 
